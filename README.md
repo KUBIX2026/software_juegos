@@ -42,7 +42,7 @@ flowchart LR
   D --> HAL2["HAL: dibujar"]
   S --> HAL2
   HAL2 --> PC["PC: ventana y audio SDL2"]
-  HAL2 --> FPGA["Consola: panel HUB75 64x64 y audio I2S"]
+  HAL2 --> FPGA["Consola: panel HUB75 64x64 (sin audio)"]
 ```
 
 ### Consola KUBIX (hardware sobre el que corre)
@@ -55,7 +55,6 @@ flowchart LR
   KB["Teclado PS/2"] --> CPU
   MOUSE["Mouse PS/2"] --> CPU
   CPU --> HUB["Panel HUB75 64x64"]
-  CPU --> I2S["Audio I2S"]
   CPU --> MAX["Matriz LED MAX7219"]
   CPU --> M5["Pantallas M5Stack"]
   CPU <--> EEPROM["EEPROM I2C: puntajes"]
